@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fade Out Siblings</title>
+  <style>
+    body {
+      background: #fffefe;
+      display: flex;
+      height: 100%;
+    }
+
+    .container {
+      width: 100%;
+      height: 150px;
+      border: 2px solid #ccc;
+      background: #fff;
+      padding: 20px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .item {
+      font-size: 18px;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    
+    .container:hover .item {
+      opacity: 0.3;
+    }
+
+    
+    .container .item:hover {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="item">Case 1</div>
+    <div class="item">Case 2</div>
+    <div class="item">Case 3</div>
+  </div>
+</body>
+</html>
